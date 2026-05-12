@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Gemforge</title>
+<meta name="description" content="Privacy policy for Gemforge, a match-3 puzzle game by AlHadi Development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0a18;
+    --bg-2: #14112a;
+    --ink: #ece6d3;
+    --ink-dim: #b8b09a;
+    --gold: #d4a84a;
+    --gold-bright: #f4d27a;
+    --ruby: #c8336b;
+    --sapphire: #4a6fc8;
+    --emerald: #4ab87a;
+    --amethyst: #9a5dc4;
+    --border: rgba(212, 168, 74, 0.22);
+    --border-strong: rgba(212, 168, 74, 0.55);
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 19px;
+    line-height: 1.7;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background:
+      radial-gradient(ellipse at top, rgba(154, 93, 196, 0.18) 0%, transparent 55%),
+      radial-gradient(ellipse at bottom right, rgba(74, 111, 200, 0.12) 0%, transparent 60%),
+      linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+    background-attachment: fixed;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  /* Floating gem decorations */
+  .gem-decor {
+    position: fixed;
+    pointer-events: none;
+    opacity: 0.08;
+    z-index: 0;
+  }
+  .gem-decor svg { width: 100%; height: 100%; }
+  .gem-1 { top: 8%; left: 4%; width: 90px; height: 90px; animation: drift 22s ease-in-out infinite; }
+  .gem-2 { top: 28%; right: 6%; width: 70px; height: 70px; animation: drift 18s ease-in-out infinite reverse; }
+  .gem-3 { bottom: 18%; left: 7%; width: 100px; height: 100px; animation: drift 26s ease-in-out infinite; }
+  .gem-4 { bottom: 8%; right: 5%; width: 80px; height: 80px; animation: drift 20s ease-in-out infinite reverse; }
+
+  @keyframes drift {
+    0%, 100% { transform: translate(0, 0) rotate(0deg); }
+    50% { transform: translate(20px, -30px) rotate(15deg); }
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 80px 28px 100px;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Header */
+  header {
+    text-align: center;
+    margin-bottom: 60px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+  }
+
+  header::after {
+    content: '✦';
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--gold);
+    background: var(--bg);
+    padding: 0 14px;
+    font-size: 18px;
+  }
+
+  .brand {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.4em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 18px;
+    opacity: 0.85;
+  }
+
+  h1 {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: clamp(36px, 6vw, 54px);
+    letter-spacing: 0.06em;
+    margin: 0 0 14px;
+    color: var(--ink);
+    line-height: 1.15;
+    text-shadow: 0 0 30px rgba(212, 168, 74, 0.15);
+  }
+
+  .subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 20px;
+    color: var(--ink-dim);
+    margin: 0;
+    letter-spacing: 0.02em;
+  }
+
+  .meta {
+    margin-top: 24px;
+    font-size: 14px;
+    color: var(--ink-dim);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-family: 'Cinzel', serif;
+    font-weight: 500;
+  }
+
+  /* Sections */
+  section {
+    margin-bottom: 48px;
+  }
+
+  h2 {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: 0.05em;
+    color: var(--gold-bright);
+    margin: 0 0 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  h2::before {
+    content: '';
+    width: 7px;
+    height: 7px;
+    background: var(--gold);
+    transform: rotate(45deg);
+    flex-shrink: 0;
+  }
+
+  h3 {
+    font-family: 'Cinzel', serif;
+    font-weight: 500;
+    font-size: 17px;
+    letter-spacing: 0.06em;
+    color: var(--ink);
+    margin: 28px 0 12px;
+    text-transform: uppercase;
+  }
+
+  p {
+    margin: 0 0 16px;
+    color: var(--ink);
+  }
+
+  p.lead {
+    font-size: 21px;
+    color: var(--ink);
+    font-style: italic;
+    border-left: 2px solid var(--gold);
+    padding-left: 20px;
+    margin-bottom: 24px;
+  }
+
+  ul {
+    margin: 0 0 20px;
+    padding-left: 0;
+    list-style: none;
+  }
+
+  li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 10px;
+  }
+
+  li::before {
+    content: '◆';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--gold);
+    font-size: 12px;
+  }
+
+  strong {
+    color: var(--gold-bright);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+  }
+
+  /* Callout box */
+  .callout {
+    background: rgba(212, 168, 74, 0.06);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--gold);
+    padding: 22px 26px;
+    margin: 24px 0;
+    border-radius: 2px;
+  }
+
+  .callout p:last-child { margin-bottom: 0; }
+
+  /* Contact card */
+  .contact-card {
+    background: linear-gradient(135deg, rgba(212, 168, 74, 0.08), rgba(154, 93, 196, 0.06));
+    border: 1px solid var(--border-strong);
+    padding: 32px;
+    margin-top: 24px;
+    text-align: center;
+  }
+
+  .contact-card h3 {
+    margin-top: 0;
+    color: var(--gold);
+  }
+
+  .contact-card a {
+    color: var(--gold-bright);
+    text-decoration: none;
+    border-bottom: 1px solid var(--border);
+    transition: border-color 0.2s;
+    font-size: 18px;
+  }
+
+  .contact-card a:hover {
+    border-color: var(--gold-bright);
+  }
+
+  /* Footer */
+  footer {
+    margin-top: 80px;
+    padding-top: 40px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    font-size: 14px;
+    color: var(--ink-dim);
+    letter-spacing: 0.05em;
+  }
+
+  footer .seal {
+    font-family: 'Cinzel', serif;
+    color: var(--gold);
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+
+  @media (max-width: 600px) {
+    .container { padding: 50px 22px 70px; }
+    body { font-size: 17px; }
+    .gem-decor { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Decorative gems -->
+<div class="gem-decor gem-1">
+  <svg viewBox="0 0 100 100"><polygon points="50,8 88,38 70,90 30,90 12,38" fill="#c8336b" stroke="#d4a84a" stroke-width="1.5"/></svg>
+</div>
+<div class="gem-decor gem-2">
+  <svg viewBox="0 0 100 100"><polygon points="50,8 88,38 70,90 30,90 12,38" fill="#4a6fc8" stroke="#d4a84a" stroke-width="1.5"/></svg>
+</div>
+<div class="gem-decor gem-3">
+  <svg viewBox="0 0 100 100"><polygon points="50,8 88,38 70,90 30,90 12,38" fill="#4ab87a" stroke="#d4a84a" stroke-width="1.5"/></svg>
+</div>
+<div class="gem-decor gem-4">
+  <svg viewBox="0 0 100 100"><polygon points="50,8 88,38 70,90 30,90 12,38" fill="#9a5dc4" stroke="#d4a84a" stroke-width="1.5"/></svg>
+</div>
+
+<div class="container">
+
+  <header>
+    <div class="brand">AlHadi Development</div>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Gemforge — Match 3 Puzzle</p>
+    <div class="meta">Effective: 12 May 2026</div>
+  </header>
+
+  <p class="lead">
+    Gemforge is a single-player puzzle game that runs entirely on your device. We do not collect, transmit, store on our servers, or share any personal information about you.
+  </p>
+
+  <section>
+    <h2>The Short Version</h2>
+    <ul>
+      <li>We do not collect any personal data.</li>
+      <li>We do not use accounts, logins, or sign-ups.</li>
+      <li>We do not show advertisements.</li>
+      <li>We do not use analytics or tracking.</li>
+      <li>We do not share anything with third parties because there is nothing to share.</li>
+      <li>The game works fully offline.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What Gemforge Stores On Your Device</h2>
+    <p>
+      So you don't lose your progress when you close the game, Gemforge saves a small amount of information <strong>on your device only</strong>, using your device's local storage. This information never leaves your phone.
+    </p>
+    <p>What is saved locally:</p>
+    <ul>
+      <li>Your current level / chapter</li>
+      <li>Your best score</li>
+      <li>Your endless mode best score</li>
+      <li>Your sound on/off preference</li>
+      <li>Your booster inventory</li>
+    </ul>
+    <p>
+      None of this data identifies you. It contains no name, email, location, contact information, or any other personal detail. You can erase it at any time by tapping <strong>"Reset Progress"</strong> on the game's home screen, or by clearing the app's data through your device settings.
+    </p>
+  </section>
+
+  <section>
+    <h2>Permissions Gemforge Requests</h2>
+    <p>
+      Gemforge does not request access to your contacts, location, camera, microphone, photos, files, or any other sensitive system feature. The app does not require an internet connection to play.
+    </p>
+  </section>
+
+  <section>
+    <h2>Children's Privacy</h2>
+    <p>
+      Gemforge is rated for ages 13 and over. We do not knowingly collect any information from anyone, including children under 13. Because the game collects no data at all, there is no children's data to protect or delete.
+    </p>
+    <p>
+      Parents and guardians who believe their child has somehow shared information with us (which would be technically impossible under the current version of the app) may contact us using the details below.
+    </p>
+  </section>
+
+  <section>
+    <h2>Third-Party Services</h2>
+    <p>
+      The current version of Gemforge does not integrate with any third-party services, advertising networks, analytics platforms, or social media features.
+    </p>
+    <div class="callout">
+      <p>
+        <strong>Looking ahead:</strong> We may, in the future, add features such as optional advertisements, in-app purchases, anonymous crash reporting, or social leaderboards. If we add any feature that collects or shares data, we will update this privacy policy and the app's listing on Google Play <em>before</em> the change goes live, so you can review the changes and decide whether to update.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Data Security</h2>
+    <p>
+      Since no data leaves your device, there is no transmission for us to secure. Information stored locally is protected by the standard security model of your Android device and your device's lock screen, screen lock, or biometric protection.
+    </p>
+  </section>
+
+  <section>
+    <h2>Your Rights</h2>
+    <p>
+      Because Gemforge collects no personal data, there is no personal data of yours that we hold, process, or could transfer. You retain full control over the local data on your device and may delete it at any time by:
+    </p>
+    <ul>
+      <li>Using the "Reset Progress" button in the game</li>
+      <li>Clearing app data via your device's Settings → Apps → Gemforge → Storage</li>
+      <li>Uninstalling the app, which removes all local data</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Changes To This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. When we do, we will revise the "Effective" date at the top of this page and, if the changes are significant, notify users through the app or the Google Play store listing. Continued use of Gemforge after a change indicates acceptance of the revised policy.
+    </p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>If you have any questions about this Privacy Policy or about Gemforge, you can reach us at:</p>
+    <div class="contact-card">
+      <h3>AlHadi Development</h3>
+      <p><a href="mailto:support@alhadidevelopment.com">support@alhadidevelopment.com</a></p>
+      <p style="font-size: 16px; color: var(--ink-dim); margin-bottom: 0;">Dubai, United Arab Emirates</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="seal">✦ Gemforge ✦</div>
+    <div>© 2026 AlHadi Development. All rights reserved.</div>
+  </footer>
+
+</div>
+
+</body>
+</html>
